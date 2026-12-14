@@ -1,0 +1,33 @@
+<svg width="900" height="28" viewBox="0 0 900 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineGrad" x1="0" y1="14" x2="900" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="47%" stop-color="#818CF8" stop-opacity="0.85" />
+      <stop offset="53%" stop-color="#34D399" stop-opacity="0.85" />
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topFace" x1="440" y1="3" x2="460" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="leftFace" x1="440" y1="9" x2="450" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="rightFace" x1="450" y1="14" x2="460" y2="25" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#0F766E" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="14" x2="432" y2="14" stroke="url(#lineGrad)" stroke-width="1.2" />
+  <line x1="468" y1="14" x2="880" y2="14" stroke="url(#lineGrad)" stroke-width="1.2" />
+
+  <!-- Subtle 3D Isometric Cube Node -->
+  <polygon points="450,3 460,9 450,15 440,9" fill="url(#topFace)" fill-opacity="0.95" />
+  <polygon points="440,9 450,15 450,25 440,19" fill="url(#leftFace)" fill-opacity="0.95" />
+  <polygon points="460,9 460,19 450,25 450,15" fill="url(#rightFace)" fill-opacity="0.95" />
+  <polygon points="450,3 460,9 460,19 450,25 440,19 440,9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.8" fill="none" />
+</svg>
