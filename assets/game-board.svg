@@ -93,13 +93,18 @@
   <circle cx="434" cy="300" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
   <circle cx="492" cy="300" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
   <circle cx="144" cy="349" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
+  <circle cx="144" cy="349" r="18" fill="url(#discCyan)"/>
+  <ellipse cx="139" cy="343" rx="6" ry="3.5" transform="rotate(-25 139 343)" fill="#FFFFFF" opacity="0.32"/>
   <circle cx="202" cy="349" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
   <circle cx="260" cy="349" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
   <circle cx="318" cy="349" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
+  <circle cx="318" cy="349" r="18" fill="url(#discViolet)"/>
+  <ellipse cx="313" cy="343" rx="6" ry="3.5" transform="rotate(-25 313 343)" fill="#FFFFFF" opacity="0.32"/>
+  <circle cx="318" cy="349" r="3.5" fill="#FFFFFF" opacity="0.85"/>
   <circle cx="376" cy="349" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
   <circle cx="434" cy="349" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
   <circle cx="492" cy="349" r="19.5" fill="url(#slotEmpty)" stroke="#334155" stroke-width="1"/>
 
   <!-- Footer Status -->
-  <text x="320" y="424" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">Ready for your opening move! • Moves: 0</text>
+  <text x="320" y="424" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">@hariz723 Col 1 → AI Col 4 • Moves: 2</text>
 </svg>
