@@ -1,0 +1,16 @@
+{
+  "rows": 8,
+  "cols": 12,
+  "snake": [
+    [4, 4],
+    [4, 3],
+    [4, 2]
+  ],
+  "direction": "right",
+  "food": [4, 8],
+  "score": 0,
+  "best": 0,
+  "moves": 0,
+  "status": "playing",
+  "last_player": "Ready for your opening move!"
+}

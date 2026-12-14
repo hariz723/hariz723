@@ -22,6 +22,9 @@
     <a href="#-3d-widgets">
       <img src="https://img.shields.io/badge/3D_Widgets-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="3D Widgets" />
     </a>
+    <a href="#-interactive-snake-game">
+      <img src="https://img.shields.io/badge/Snake_Game-161B22?style=for-the-badge&logo=python&logoColor=34D399" alt="Snake Game" />
+    </a>
     <a href="#-3d-contribution-landscape">
       <img src="https://img.shields.io/badge/3D_Contributions-161B22?style=for-the-badge&logo=github&logoColor=34D399" alt="3D Contributions" />
     </a>
@@ -113,6 +116,23 @@
   <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
 </p>
 
+## 🐍 Interactive Snake Game
+
+<!-- SNAKE:START -->
+<p align="center">
+  <img src="./assets/snake-board.svg" alt="Interactive Cyber-Snake Arena" width="640" />
+  <br />
+  <img src="https://img.shields.io/badge/LEFT-0D1117?style=for-the-badge" alt="LEFT Unavailable" /> <a href="https://github.com/hariz723/hariz723/issues/new?title=snake%3Aup&body=Click%20**Submit%20new%20issue**%20to%20steer%20the%20Cyber-Snake%20UP!"><img src="https://img.shields.io/badge/UP-161B22?style=for-the-badge&logo=github&logoColor=34D399" alt="Move up" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=snake%3Adown&body=Click%20**Submit%20new%20issue**%20to%20steer%20the%20Cyber-Snake%20DOWN!"><img src="https://img.shields.io/badge/DOWN-161B22?style=for-the-badge&logo=github&logoColor=818CF8" alt="Move down" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=snake%3Aright&body=Click%20**Submit%20new%20issue**%20to%20steer%20the%20Cyber-Snake%20RIGHT!"><img src="https://img.shields.io/badge/RIGHT-161B22?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Move right" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=snake%3Areset&body=Click%20**Submit%20new%20issue**%20to%20start%20a%20fresh%20Cyber-Snake%20match!"><img src="https://img.shields.io/badge/New_Game-161B22?style=for-the-badge&logo=github&logoColor=white" alt="New Snake Game" /></a>
+</p>
+<p align="center">
+  <sub>🐍 <b>Play Snake:</b> Click <b>LEFT / UP / DOWN / RIGHT</b> &rarr; <b>Submit new issue</b> &rarr; GitHub Actions moves the snake &amp; updates the board!</sub>
+</p>
+<!-- SNAKE:END -->
+
+<p align="center">
+  <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
+</p>
+
 ## 🧊 3D Contribution Landscape
 
 <p align="center">
@@ -124,7 +144,15 @@
 </p>
 
 <p align="center">
-  <sub>Automatically rendered in 3D isometric projection daily via GitHub Actions.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+    <img src="./assets/github-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="900" />
+  </picture>
+</p>
+
+<p align="center">
+  <sub>Automatically rendered in 3D isometric projection &amp; contribution snake animation via GitHub Actions.</sub>
 </p>
 
 <p align="center">
