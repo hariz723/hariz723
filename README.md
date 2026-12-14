@@ -238,12 +238,11 @@
 ## 📊 GitHub Telemetry
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hariz723&theme=tokyo_night" alt="GitHub Profile Details" />
-  <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=hariz723&theme=tokyo_night&utcOffset=5.5" alt="Productive Time" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=hariz723&theme=tokyo_night" alt="Most Commit Language" />
-  <br />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hariz723&theme=tokyo_night" alt="Repos Per Language" />
+  <img src="./assets/telemetry-3d.svg" alt="Modern 3D GitHub Telemetry Dashboard" width="900" />
+</p>
+
+<p align="center">
+  <sub>Live 3D isometric telemetry dashboard automatically synced daily via GitHub Actions.</sub>
 </p>
 
 <p align="center">
