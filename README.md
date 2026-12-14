@@ -1,11 +1,36 @@
 <div align="center">
 
-  <img src="./assets/hero-3d.webp" alt="3D Isometric AI & Systems Core" width="720" />
-
   <h1>Hi, I'm Hari 👋</h1>
 
+<!-- GAME:START -->
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Autonomous+AI+Systems+%E2%80%A2+MCP+Servers+%E2%80%A2+RAG;Full-Stack+Engineering+%E2%80%A2+FastAPI+%E2%80%A2+TypeScript;Interactive+3D+Web+%E2%80%A2+Observability+%E2%80%A2+Linux" alt="Typing SVG" />
+    <img src="./assets/game-board.svg" alt="Interactive 3D Connect-4 vs AI" width="640" />
+  </p>
+  <p>
+    <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A1&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%201!"><img src="https://img.shields.io/badge/Col_1-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 1" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A2&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%202!"><img src="https://img.shields.io/badge/Col_2-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 2" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A3&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%203!"><img src="https://img.shields.io/badge/Col_3-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 3" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A4&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%204!"><img src="https://img.shields.io/badge/Col_4-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 4" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A5&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%205!"><img src="https://img.shields.io/badge/Col_5-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 5" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A6&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%206!"><img src="https://img.shields.io/badge/Col_6-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 6" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A7&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%207!"><img src="https://img.shields.io/badge/Col_7-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 7" /></a>
+    <br />
+    <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Areset&body=Click%20**Submit%20new%20issue**%20to%20start%20a%20fresh%20Connect-4%20match!"><img src="https://img.shields.io/badge/New_Game-161B22?style=for-the-badge&logo=github&logoColor=white" alt="New Game" /></a>
+  </p>
+  <p><sub>🎮 <b>How to play:</b> Click any column button above &rarr; click <b>Submit new issue</b> &rarr; GitHub Actions processes your move &amp; Hari's Minimax AI replies in ~15s!</sub></p>
+<!-- GAME:END -->
+
+  <p>
+    <img src="./assets/interactive-terminal-hud.svg" alt="Interactive 3D Terminal HUD Widget" width="720" />
+  </p>
+
+  <p>
+    <a href="#-3d-widgets">
+      <img src="https://img.shields.io/badge/3D_Widgets-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="3D Widgets" />
+    </a>
+    <a href="#-3d-contribution-landscape">
+      <img src="https://img.shields.io/badge/3D_Contributions-161B22?style=for-the-badge&logo=github&logoColor=34D399" alt="3D Contributions" />
+    </a>
+    <a href="#-featured-builds">
+      <img src="https://img.shields.io/badge/Featured_Builds-161B22?style=for-the-badge&logo=fastapi&logoColor=818CF8" alt="Featured Builds" />
+    </a>
+    <a href="#-tech-stack">
+      <img src="https://img.shields.io/badge/Tech_Stack-161B22?style=for-the-badge&logo=python&logoColor=FBBF24" alt="Tech Stack" />
+    </a>
   </p>
 
   <p>
@@ -22,6 +47,26 @@
   </p>
 
 </div>
+
+<details>
+  <summary><b>🎛️ Interactive Architecture Console — Click to expand live system blueprint</b></summary>
+
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│  hariz723 // SYSTEM ARCHITECTURE BLUEPRINT                                 │
+├────────────────────────────────────────────────────────────────────────────┤
+│  1. Agentic Layer     ──▶ LangGraph • CrewAI • LiveKit Voice • LiteLLM     │
+│  2. Protocol & Tools  ──▶ Model Context Protocol (MCP) • Playwright        │
+│  3. Memory & Tracing  ──▶ Qdrant Vector DB • Langfuse • OpenTelemetry      │
+│  4. API & 3D Web      ──▶ FastAPI • Pydantic v2 • TypeScript • Vite • TW4  │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+- **Agentic Research & Automation:** Multi-agent orchestration (`autonomous-ai-researcher`, `automation-agent`)
+- **Self-Healing MCP Servers:** Browser & metadata tooling (`custom-mcp`, `python_mcp`)
+- **Observability-First RAG:** End-to-end tracing and vector retrieval (`rag-with-langfuse`)
+
+</details>
 
 <p align="center">
   <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
@@ -51,6 +96,18 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
+</p>
+
+## 🪐 3D Widgets
+
+<p align="center">
+  <img src="./assets/3d-core-widget.svg" alt="Animated 3D Systems Core Widget" height="320" />
+  &nbsp;
+  <img src="https://gitascii.com/api/hariz723?widgets=godprofile-globe" alt="Live 3D GitHub Contribution Globe Widget" height="320" />
+</p>
 
 <p align="center">
   <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
@@ -89,7 +146,7 @@
   <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
 </p>
 
-## 🛠️ Tech Stack
+## 🔧 Tech Stack
 
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=3776AB)

@@ -1,0 +1,21 @@
+{
+  "board": [
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0]
+  ],
+  "status": "playing",
+  "winner": 0,
+  "winning_cells": [],
+  "last_move": null,
+  "last_player": "Ready for your opening move!",
+  "moves": 0,
+  "scores": {
+    "player": 0,
+    "ai": 0,
+    "draws": 0
+  }
+}
