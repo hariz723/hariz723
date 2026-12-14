@@ -4,15 +4,15 @@
   "snake": [
     [
       4,
+      7
+    ],
+    [
+      4,
       6
     ],
     [
       4,
       5
-    ],
-    [
-      4,
-      4
     ]
   ],
   "direction": "right",
@@ -22,7 +22,7 @@
   ],
   "score": 0,
   "best": 0,
-  "moves": 2,
+  "moves": 3,
   "status": "playing",
   "last_player": "@hariz723 moved right"
 }
