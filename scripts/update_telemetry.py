@@ -15,7 +15,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter, defaultdict
 from pathlib import Path
 
-USERNAME = "hariz"
+USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER") or "hariz723"
 
 
 def fetch_json(url: str, token: str | None = None) -> dict | list:
@@ -199,7 +199,7 @@ def render_telemetry_svg(
         ("#F472B6", "#EC4899", "#9D174D"),  # Pink
     ]
     total_lang_repos = max(1, sum(c for _, c in lang_counts))
-    max_lang = max(1, max(c for _, c in lang_counts))
+    max_lang = max(1, max((c for _, c in lang_counts), default=1))
     top_langs = lang_counts[:5]
     col_spacing = 72
     bar_start_x = lx + 60
@@ -226,7 +226,7 @@ def render_telemetry_svg(
 
     m_floor_y = ry + 188
     parts.append(f'  <line x1="{rx+22}" y1="{m_floor_y+8}" x2="{rx+rw-22}" y2="{m_floor_y+8}" stroke="#1F2937" stroke-width="1" stroke-dasharray="3 3"/>')
-    max_m = max(1, max(v for _, v in monthly_bars))
+    max_m = max(1, max((v for _, v in monthly_bars), default=1))
     m_start_x = rx + 38
     m_step = 31
     for i, (m_label, val) in enumerate(monthly_bars):
@@ -248,7 +248,7 @@ def render_telemetry_svg(
     wy = ry + 230
     parts.append(f'  <line x1="{rx+18}" y1="{wy-10}" x2="{rx+rw-18}" y2="{wy-10}" stroke="#21262D" stroke-width="1"/>')
     parts.append(f'  <text x="{rx+20}" y="{wy+12}" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">CADENCE</text>')
-    max_w = max(1, max(v for _, v in weekday_bars))
+    max_w = max(1, max((v for _, v in weekday_bars), default=1))
     for i, (w_lbl, w_val) in enumerate(weekday_bars):
         wx = rx + 96 + i * 44
         ratio = w_val / max_w if max_w > 0 else 0
