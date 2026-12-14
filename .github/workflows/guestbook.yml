@@ -1,0 +1,53 @@
+name: Visitor-Guestbook
+
+on:
+  issues:
+    types:
+      - opened
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: visitor-guestbook
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    if: startsWith(github.event.issue.title, 'guestbook:sign')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sign Guestbook
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: |
+          python3 scripts/sign_guestbook.py \
+            --body "$ISSUE_BODY" \
+            --player "$ISSUE_AUTHOR" \
+            --reply-out /tmp/guestbook_reply.txt
+
+      - name: Commit & Push Guestbook
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/guestbook.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(guestbook): add visitor signature"
+            git push
+          fi
+
+      - name: Reply and Close Issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --repo "${{ github.repository }}" --body-file /tmp/guestbook_reply.txt
+          gh issue close "$ISSUE_NUMBER" --repo "${{ github.repository }}" --reason completed

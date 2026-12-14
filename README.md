@@ -1,18 +1,8 @@
 <div align="center">
 
-  <h1>Hi, I'm Hari 👋</h1>
+  <img src="./assets/profile-banner-top.svg" alt="Animated 3D Aurora Profile Header" width="100%" />
 
-<!-- GAME:START -->
-  <p>
-    <img src="./assets/game-board.svg" alt="Interactive 3D Connect-4 vs AI" width="640" />
-  </p>
-  <p>
-    <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A1&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%201!"><img src="https://img.shields.io/badge/Col_1-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 1" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A2&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%202!"><img src="https://img.shields.io/badge/Col_2-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 2" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A3&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%203!"><img src="https://img.shields.io/badge/Col_3-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 3" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A4&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%204!"><img src="https://img.shields.io/badge/Col_4-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 4" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A5&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%205!"><img src="https://img.shields.io/badge/Col_5-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 5" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A6&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%206!"><img src="https://img.shields.io/badge/Col_6-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 6" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Amove%3A7&body=Click%20**Submit%20new%20issue**%20to%20drop%20your%20Cyan%20disc%20into%20Column%207!"><img src="https://img.shields.io/badge/Col_7-161B22?style=for-the-badge&logo=modelcontextprotocol&logoColor=38BDF8" alt="Drop Column 7" /></a>
-    <br />
-    <a href="https://github.com/hariz723/hariz723/issues/new?title=game%3Areset&body=Click%20**Submit%20new%20issue**%20to%20start%20a%20fresh%20Connect-4%20match!"><img src="https://img.shields.io/badge/New_Game-161B22?style=for-the-badge&logo=github&logoColor=white" alt="New Game" /></a>
-  </p>
-  <p><sub>🎮 <b>How to play:</b> Click any column button above &rarr; click <b>Submit new issue</b> &rarr; GitHub Actions processes your move &amp; Hari's Minimax AI replies in ~15s!</sub></p>
-<!-- GAME:END -->
+  <h1>Hi, I'm Hari 👋</h1>
 
   <p>
     <img src="./assets/interactive-terminal-hud.svg" alt="Interactive 3D Terminal HUD Widget" width="720" />
@@ -33,6 +23,9 @@
     </a>
     <a href="#-tech-stack">
       <img src="https://img.shields.io/badge/Tech_Stack-161B22?style=for-the-badge&logo=python&logoColor=FBBF24" alt="Tech Stack" />
+    </a>
+    <a href="#-community-poll">
+      <img src="https://img.shields.io/badge/Poll_%26_Wall-161B22?style=for-the-badge&logo=github&logoColor=F472B6" alt="Poll and Guestbook" />
     </a>
   </p>
 
@@ -249,13 +242,41 @@
   <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
 </p>
 
+## 🗳️ Community Poll
+
+<!-- POLL:START -->
+<p align="center">
+  <img src="./assets/poll-3d.svg" alt="Interactive 3D Community Poll" width="760" />
+  <br />
+  <a href="https://github.com/hariz723/hariz723/issues/new?title=poll%3Avote%3A1&body=Click%20**Submit%20new%20issue**%20to%20vote%20for%20Option%201!"><img src="https://img.shields.io/badge/Vote_1-161B22?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Vote Option 1" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=poll%3Avote%3A2&body=Click%20**Submit%20new%20issue**%20to%20vote%20for%20Option%202!"><img src="https://img.shields.io/badge/Vote_2-161B22?style=for-the-badge&logo=github&logoColor=818CF8" alt="Vote Option 2" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=poll%3Avote%3A3&body=Click%20**Submit%20new%20issue**%20to%20vote%20for%20Option%203!"><img src="https://img.shields.io/badge/Vote_3-161B22?style=for-the-badge&logo=github&logoColor=34D399" alt="Vote Option 3" /></a> <a href="https://github.com/hariz723/hariz723/issues/new?title=poll%3Avote%3A4&body=Click%20**Submit%20new%20issue**%20to%20vote%20for%20Option%204!"><img src="https://img.shields.io/badge/Vote_4-161B22?style=for-the-badge&logo=github&logoColor=F472B6" alt="Vote Option 4" /></a>
+</p>
+<!-- POLL:END -->
+
+<p align="center">
+  <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
+</p>
+
+## ✍️ Visitor Guestbook
+
+<!-- GUESTBOOK:START -->
+<p align="center">
+  <a href="https://github.com/hariz723/hariz723/issues/new?title=guestbook%3Asign&body=Write%20your%20message%20below%20and%20click%20Submit%20new%20issue%21%0A%0A"><img src="https://img.shields.io/badge/Sign_Guestbook-161B22?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Sign Guestbook" /></a>
+</p>
+
+| Visitor | Message | Date |
+| :--- | :--- | :---: |
+| [**@hariz723**](https://github.com/hariz723) | Welcome to my profile! Drop a quick hello or feedback below. | `2026-12-15` |
+<!-- GUESTBOOK:END -->
+
+<p align="center">
+  <img src="./assets/divider-3d.svg" alt="3D Isometric Divider" width="100%" />
+</p>
+
 ## 🔗 Connect with Me
 
 - 💼 **LinkedIn:** [hari-prasanth-annadurai](https://www.linkedin.com/in/hari-prasanth-annadurai/)
 - ✉️ **Email:** [annaduraihariprasanth@gmail.com](mailto:annaduraihariprasanth@gmail.com)
 
----
-
 <p align="center">
-  <em>🚀 "Obsessed with Clean Code, Agentic Systems & Continuous Learning."</em>
+  <img src="./assets/profile-banner-bottom.svg" alt="Animated 3D Cyber-Wave Footer" width="100%" />
 </p>

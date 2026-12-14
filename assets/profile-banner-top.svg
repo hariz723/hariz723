@@ -1,0 +1,75 @@
+<svg width="900" height="120" viewBox="0 0 900 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="topBg" x1="0" y1="0" x2="900" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="edgeGlow" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#34D399" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="topClip">
+      <rect x="1" y="1" width="898" height="118" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="118.5" rx="16" fill="url(#topBg)" stroke="#30363D" stroke-width="1.5"/>
+
+  <g clip-path="url(#topClip)">
+    <!-- Animated Flowing 3D Aurora Waves -->
+    <path fill="url(#wave1)">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,70 C180,25 320,105 520,62 C700,22 800,88 900,52 L900,120 L0,120 Z;
+                M0,56 C200,98 360,24 540,72 C710,112 810,36 900,68 L900,120 L0,120 Z;
+                M0,70 C180,25 320,105 520,62 C700,22 800,88 900,52 L900,120 L0,120 Z"/>
+    </path>
+    <path fill="url(#wave2)">
+      <animate attributeName="d" dur="10s" repeatCount="indefinite"
+        values="M0,84 C220,112 360,42 560,82 C730,114 820,56 900,80 L900,120 L0,120 Z;
+                M0,72 C190,38 380,108 570,64 C740,28 830,96 900,66 L900,120 L0,120 Z;
+                M0,84 C220,112 360,42 560,82 C730,114 820,56 900,80 L900,120 L0,120 Z"/>
+    </path>
+
+    <!-- Luminous Crest Line -->
+    <path fill="none" stroke="url(#edgeGlow)" stroke-width="1.6">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,70 C180,25 320,105 520,62 C700,22 800,88 900,52;
+                M0,56 C200,98 360,24 540,72 C710,112 810,36 900,68;
+                M0,70 C180,25 320,105 520,62 C700,22 800,88 900,52"/>
+    </path>
+
+    <!-- Drifting Ambient Particles -->
+    <circle cx="110" cy="36" r="2" fill="#38BDF8" opacity="0.7">
+      <animate attributeName="cy" values="36;22;36" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="285" cy="28" r="1.8" fill="#34D399" opacity="0.6">
+      <animate attributeName="cy" values="28;44;28" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="620" cy="34" r="2.2" fill="#818CF8" opacity="0.75">
+      <animate attributeName="cy" values="34;18;34" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;0.95;0.3" dur="4.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="40" r="1.8" fill="#F472B6" opacity="0.65">
+      <animate attributeName="cy" values="40;24;40" dur="5.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="5.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="450" y="54" text-anchor="middle" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3.5">HARIZ723 // AI • MCP • FULL-STACK • 3D</text>
+  <text x="450" y="76" text-anchor="middle" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">AUTONOMOUS SYSTEMS &amp; INTERACTIVE ENGINEERING</text>
+</svg>

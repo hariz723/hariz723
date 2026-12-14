@@ -1,0 +1,34 @@
+{
+  "question": "What should I build & open-source next?",
+  "options": [
+    {
+      "id": "1",
+      "label": "Autonomous Multi-Agent Dev Tool",
+      "color": "#38BDF8",
+      "shadow": "#0284C7",
+      "votes": 0
+    },
+    {
+      "id": "2",
+      "label": "Real-Time Voice + MCP Server",
+      "color": "#818CF8",
+      "shadow": "#4338CA",
+      "votes": 0
+    },
+    {
+      "id": "3",
+      "label": "Interactive Three.js 3D AI Portfolio",
+      "color": "#34D399",
+      "shadow": "#059669",
+      "votes": 0
+    },
+    {
+      "id": "4",
+      "label": "Local-First RAG & Langfuse Studio",
+      "color": "#F472B6",
+      "shadow": "#BE185D",
+      "votes": 0
+    }
+  ],
+  "voters": {}
+}

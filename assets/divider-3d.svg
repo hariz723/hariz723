@@ -25,9 +25,22 @@
   <line x1="20" y1="14" x2="432" y2="14" stroke="url(#lineGrad)" stroke-width="1.2" />
   <line x1="468" y1="14" x2="880" y2="14" stroke="url(#lineGrad)" stroke-width="1.2" />
 
+  <!-- Animated Outward Photon Pulses -->
+  <circle cx="432" cy="14" r="2.2" fill="#38BDF8">
+    <animate attributeName="cx" values="432;40" dur="3.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0.9;0" dur="3.6s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="468" cy="14" r="2.2" fill="#34D399">
+    <animate attributeName="cx" values="468;860" dur="3.6s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0;1;0.9;0" dur="3.6s" repeatCount="indefinite" />
+  </circle>
+
   <!-- Subtle 3D Isometric Cube Node -->
-  <polygon points="450,3 460,9 450,15 440,9" fill="url(#topFace)" fill-opacity="0.95" />
-  <polygon points="440,9 450,15 450,25 440,19" fill="url(#leftFace)" fill-opacity="0.95" />
-  <polygon points="460,9 460,19 450,25 450,15" fill="url(#rightFace)" fill-opacity="0.95" />
-  <polygon points="450,3 460,9 460,19 450,25 440,19 440,9" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="0.8" fill="none" />
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-1.5; 0,0" dur="3.2s" repeatCount="indefinite" />
+    <polygon points="450,3 460,9 450,15 440,9" fill="url(#topFace)" fill-opacity="0.95" />
+    <polygon points="440,9 450,15 450,25 440,19" fill="url(#leftFace)" fill-opacity="0.95" />
+    <polygon points="460,9 460,19 450,25 450,15" fill="url(#rightFace)" fill-opacity="0.95" />
+    <polygon points="450,3 460,9 460,19 450,25 440,19 440,9" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="0.9" fill="none" />
+  </g>
 </svg>

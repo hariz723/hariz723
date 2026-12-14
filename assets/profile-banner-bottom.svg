@@ -1,0 +1,43 @@
+<svg width="900" height="110" viewBox="0 0 900 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="botBg" x1="0" y1="0" x2="900" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="bWave1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="bEdge" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#34D399" stop-opacity="0.8"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="botClip">
+      <rect x="1" y="1" width="898" height="108" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="898.5" height="108.5" rx="16" fill="url(#botBg)" stroke="#30363D" stroke-width="1.5"/>
+
+  <g clip-path="url(#botClip)">
+    <path fill="url(#bWave1)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,40 C200,82 360,12 560,52 C740,86 820,24 900,48 L900,0 L0,0 Z;
+                M0,56 C180,14 350,82 540,36 C710,4 820,68 900,32 L900,0 L0,0 Z;
+                M0,40 C200,82 360,12 560,52 C740,86 820,24 900,48 L900,0 L0,0 Z"/>
+    </path>
+    <path fill="none" stroke="url(#bEdge)" stroke-width="1.4">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,40 C200,82 360,12 560,52 C740,86 820,24 900,48;
+                M0,56 C180,14 350,82 540,36 C710,4 820,68 900,32;
+                M0,40 C200,82 360,12 560,52 C740,86 820,24 900,48"/>
+    </path>
+  </g>
+
+  <text x="450" y="66" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="600">Obsessed with Clean Code, Agentic Systems &amp; Continuous Learning.</text>
+  <text x="450" y="88" text-anchor="middle" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.2">THANKS FOR VISITING • STAR A REPO OR SAY HI IN THE GUESTBOOK</text>
+</svg>
