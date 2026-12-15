@@ -3,6 +3,10 @@
   "cols": 12,
   "snake": [
     [
+      5,
+      9
+    ],
+    [
       4,
       9
     ],
@@ -13,20 +17,16 @@
     [
       4,
       7
-    ],
-    [
-      4,
-      6
     ]
   ],
-  "direction": "right",
+  "direction": "down",
   "food": [
     7,
     1
   ],
   "score": 10,
   "best": 10,
-  "moves": 5,
+  "moves": 6,
   "status": "playing",
-  "last_player": "@hariz723 moved right"
+  "last_player": "@praveenkumar-selvakumar-agilysys moved down"
 }
