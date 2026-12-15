@@ -4,6 +4,10 @@
   "snake": [
     [
       4,
+      9
+    ],
+    [
+      4,
       8
     ],
     [
@@ -13,10 +17,6 @@
     [
       4,
       6
-    ],
-    [
-      4,
-      5
     ]
   ],
   "direction": "right",
@@ -26,7 +26,7 @@
   ],
   "score": 10,
   "best": 10,
-  "moves": 4,
+  "moves": 5,
   "status": "playing",
-  "last_player": "@hariz723 moved right & ate orb (+10)"
+  "last_player": "@hariz723 moved right"
 }

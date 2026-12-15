@@ -136,15 +136,15 @@
   </circle>
   <circle cx="131.0" cy="333.0" r="9.5" fill="url(#foodOrb)"/>
   <ellipse cx="128.0" cy="330.0" rx="3" ry="1.8" transform="rotate(-25 128.0 330.0)" fill="#FFFFFF" opacity="0.55"/>
-  <rect x="284" y="221" width="34" height="26" rx="7" fill="#065F46" opacity="0.65"/>
-  <rect x="282" y="218" width="34" height="26" rx="7" fill="url(#bodyGrad)" opacity="0.87"/>
   <rect x="326" y="221" width="34" height="26" rx="7" fill="#065F46" opacity="0.65"/>
-  <rect x="324" y="218" width="34" height="26" rx="7" fill="url(#bodyGrad)" opacity="0.9"/>
+  <rect x="324" y="218" width="34" height="26" rx="7" fill="url(#bodyGrad)" opacity="0.87"/>
   <rect x="368" y="221" width="34" height="26" rx="7" fill="#065F46" opacity="0.65"/>
-  <rect x="366" y="218" width="34" height="26" rx="7" fill="url(#bodyGrad)" opacity="0.93"/>
-  <rect x="410" y="221" width="34" height="26" rx="8" fill="#0369A1" opacity="0.7"/>
-  <rect x="408" y="218" width="34" height="26" rx="8" fill="url(#headGrad)" stroke="#BAE6FD" stroke-width="1"/>
-  <circle cx="431.0" cy="226.0" r="2.6" fill="#0D1117"/><circle cx="431.0" cy="236.0" r="2.6" fill="#0D1117"/>
-  <circle cx="431.6" cy="225.4" r="0.9" fill="#FFFFFF"/><circle cx="431.6" cy="235.4" r="0.9" fill="#FFFFFF"/>
-  <text x="320" y="376" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">@hariz723 moved right &amp; ate orb (+10) • Moves: 4</text>
+  <rect x="366" y="218" width="34" height="26" rx="7" fill="url(#bodyGrad)" opacity="0.9"/>
+  <rect x="410" y="221" width="34" height="26" rx="7" fill="#065F46" opacity="0.65"/>
+  <rect x="408" y="218" width="34" height="26" rx="7" fill="url(#bodyGrad)" opacity="0.93"/>
+  <rect x="452" y="221" width="34" height="26" rx="8" fill="#0369A1" opacity="0.7"/>
+  <rect x="450" y="218" width="34" height="26" rx="8" fill="url(#headGrad)" stroke="#BAE6FD" stroke-width="1"/>
+  <circle cx="473.0" cy="226.0" r="2.6" fill="#0D1117"/><circle cx="473.0" cy="236.0" r="2.6" fill="#0D1117"/>
+  <circle cx="473.6" cy="225.4" r="0.9" fill="#FFFFFF"/><circle cx="473.6" cy="235.4" r="0.9" fill="#FFFFFF"/>
+  <text x="320" y="376" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">@hariz723 moved right • Moves: 5</text>
 </svg>
