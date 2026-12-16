@@ -29,7 +29,7 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="34" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.1">hariz723 // 3D GITHUB TELEMETRY</text>
-  <text x="874" y="34" text-anchor="end" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SYNCED 2026-12-14 UTC</text>
+  <text x="874" y="34" text-anchor="end" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SYNCED 2026-12-16 UTC</text>
   <line x1="24" y1="50" x2="876" y2="50" stroke="#21262D" stroke-width="1"/>
 
   <rect x="32" y="72" width="198" height="78" rx="12" fill="#070A0F" stroke="#1E293B" stroke-width="1"/>
@@ -42,19 +42,19 @@
   <rect x="243" y="66" width="198" height="78" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
   <rect x="244" y="67" width="196" height="3" rx="1.5" fill="#34D399" opacity="0.85"/>
   <text x="259" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">ACTIVE DAYS</text>
-  <text x="259" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">31</text>
+  <text x="259" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">32</text>
   <text x="427" y="117" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Last 366 Days</text>
   <rect x="464" y="72" width="198" height="78" rx="12" fill="#070A0F" stroke="#1E293B" stroke-width="1"/>
   <rect x="459" y="66" width="198" height="78" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
   <rect x="460" y="67" width="196" height="3" rx="1.5" fill="#818CF8" opacity="0.85"/>
   <text x="475" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">BEST STREAK</text>
   <text x="475" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">3d</text>
-  <text x="643" y="117" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Current: 2d</text>
+  <text x="643" y="117" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Current: 3d</text>
   <rect x="680" y="72" width="198" height="78" rx="12" fill="#070A0F" stroke="#1E293B" stroke-width="1"/>
   <rect x="675" y="66" width="198" height="78" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
   <rect x="676" y="67" width="196" height="3" rx="1.5" fill="#F472B6" opacity="0.85"/>
   <text x="691" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">FOLLOWERS</text>
-  <text x="691" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">7</text>
+  <text x="691" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">8</text>
   <text x="859" y="117" text-anchor="end" fill="#F472B6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">GitHub Network</text>
   <rect x="33" y="172" width="408" height="276" rx="14" fill="#070A0F" stroke="#1E293B" stroke-width="1"/>
   <rect x="27" y="166" width="408" height="276" rx="14" fill="#11161E" stroke="#30363D" stroke-width="1.2"/>
@@ -104,21 +104,21 @@
   <line x1="473" y1="206" x2="855" y2="206" stroke="#21262D" stroke-width="1"/>
   <line x1="477" y1="362" x2="851" y2="362" stroke="#1F2937" stroke-width="1" stroke-dasharray="3 3"/>
   <g>
-    <polygon points="483,329.4 493,333.9 493,358.5 483,354" fill="#0EA5E9"/>
-    <polygon points="493,333.9 503,329.4 503,354 493,358.5" fill="#0369A1"/>
-    <polygon points="493,324.9 503,329.4 493,333.9 483,329.4" fill="#38BDF8"/>
+    <polygon points="483,325.5 493,330.0 493,358.5 483,354" fill="#0EA5E9"/>
+    <polygon points="493,330.0 503,325.5 503,354 493,358.5" fill="#0369A1"/>
+    <polygon points="493,321.0 503,325.5 493,330.0 483,325.5" fill="#38BDF8"/>
   </g>
   <text x="493" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Jan</text>
   <g>
-    <polygon points="514,329.4 524,333.9 524,358.5 514,354" fill="#0EA5E9"/>
-    <polygon points="524,333.9 534,329.4 534,354 524,358.5" fill="#0369A1"/>
-    <polygon points="524,324.9 534,329.4 524,333.9 514,329.4" fill="#38BDF8"/>
+    <polygon points="514,325.5 524,330.0 524,358.5 514,354" fill="#0EA5E9"/>
+    <polygon points="524,330.0 534,325.5 534,354 524,358.5" fill="#0369A1"/>
+    <polygon points="524,321.0 534,325.5 524,330.0 514,325.5" fill="#38BDF8"/>
   </g>
   <text x="524" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Feb</text>
   <g>
-    <polygon points="545,336.7 555,341.2 555,358.5 545,354" fill="#0EA5E9"/>
-    <polygon points="555,341.2 565,336.7 565,354 555,358.5" fill="#0369A1"/>
-    <polygon points="555,332.2 565,336.7 555,341.2 545,336.7" fill="#38BDF8"/>
+    <polygon points="545,334.7 555,339.2 555,358.5 545,354" fill="#0EA5E9"/>
+    <polygon points="555,339.2 565,334.7 565,354 555,358.5" fill="#0369A1"/>
+    <polygon points="555,330.2 565,334.7 555,339.2 545,334.7" fill="#38BDF8"/>
   </g>
   <text x="555" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Mar</text>
   <g>
@@ -128,15 +128,15 @@
   </g>
   <text x="586" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Apr</text>
   <g>
-    <polygon points="607,322.1 617,326.6 617,358.5 607,354" fill="#0EA5E9"/>
-    <polygon points="617,326.6 627,322.1 627,354 617,358.5" fill="#0369A1"/>
-    <polygon points="617,317.6 627,322.1 617,326.6 607,322.1" fill="#38BDF8"/>
+    <polygon points="607,325.5 617,330.0 617,358.5 607,354" fill="#0EA5E9"/>
+    <polygon points="617,330.0 627,325.5 627,354 617,358.5" fill="#0369A1"/>
+    <polygon points="617,321.0 627,325.5 617,330.0 607,325.5" fill="#38BDF8"/>
   </g>
   <text x="617" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">May</text>
   <g>
-    <polygon points="638,293.0 648,297.5 648,358.5 638,354" fill="#0EA5E9"/>
-    <polygon points="648,297.5 658,293.0 658,354 648,358.5" fill="#0369A1"/>
-    <polygon points="648,288.5 658,293.0 648,297.5 638,293.0" fill="#38BDF8"/>
+    <polygon points="638,297.6 648,302.1 648,358.5 638,354" fill="#0EA5E9"/>
+    <polygon points="648,302.1 658,297.6 658,354 648,358.5" fill="#0369A1"/>
+    <polygon points="648,293.1 658,297.6 648,302.1 638,297.6" fill="#38BDF8"/>
   </g>
   <text x="648" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Jun</text>
   <g>
@@ -146,9 +146,9 @@
   </g>
   <text x="679" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Jul</text>
   <g>
-    <polygon points="700,307.6 710,312.1 710,358.5 700,354" fill="#0EA5E9"/>
-    <polygon points="710,312.1 720,307.6 720,354 710,358.5" fill="#0369A1"/>
-    <polygon points="710,303.1 720,307.6 710,312.1 700,307.6" fill="#38BDF8"/>
+    <polygon points="700,306.9 710,311.4 710,358.5 700,354" fill="#0EA5E9"/>
+    <polygon points="710,311.4 720,306.9 720,354 710,358.5" fill="#0369A1"/>
+    <polygon points="710,302.4 720,306.9 710,311.4 700,306.9" fill="#38BDF8"/>
   </g>
   <text x="710" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Aug</text>
   <g>
@@ -158,21 +158,21 @@
   </g>
   <text x="741" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Sep</text>
   <g>
-    <polygon points="762,329.4 772,333.9 772,358.5 762,354" fill="#0EA5E9"/>
-    <polygon points="772,333.9 782,329.4 782,354 772,358.5" fill="#0369A1"/>
-    <polygon points="772,324.9 782,329.4 772,333.9 762,329.4" fill="#38BDF8"/>
+    <polygon points="762,334.7 772,339.2 772,358.5 762,354" fill="#0EA5E9"/>
+    <polygon points="772,339.2 782,334.7 782,354 772,358.5" fill="#0369A1"/>
+    <polygon points="772,330.2 782,334.7 772,339.2 762,334.7" fill="#38BDF8"/>
   </g>
   <text x="772" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Oct</text>
   <g>
-    <polygon points="793,278.4 803,282.9 803,358.5 793,354" fill="#0EA5E9"/>
-    <polygon points="803,282.9 813,278.4 813,354 803,358.5" fill="#0369A1"/>
-    <polygon points="803,273.9 813,278.4 803,282.9 793,278.4" fill="#38BDF8"/>
+    <polygon points="793,279.1 803,283.6 803,358.5 793,354" fill="#0EA5E9"/>
+    <polygon points="803,283.6 813,279.1 813,354 803,358.5" fill="#0369A1"/>
+    <polygon points="803,274.6 813,279.1 803,283.6 793,279.1" fill="#38BDF8"/>
   </g>
   <text x="803" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Nov</text>
   <g>
-    <polygon points="824,300.3 834,304.8 834,358.5 824,354" fill="#0EA5E9"/>
-    <polygon points="834,304.8 844,300.3 844,354 834,358.5" fill="#0369A1"/>
-    <polygon points="834,295.8 844,300.3 834,304.8 824,300.3" fill="#38BDF8"/>
+    <polygon points="824,279.1 834,283.6 834,358.5 824,354" fill="#0EA5E9"/>
+    <polygon points="834,283.6 844,279.1 844,354 834,358.5" fill="#0369A1"/>
+    <polygon points="834,274.6 844,279.1 834,283.6 824,279.1" fill="#38BDF8"/>
   </g>
   <text x="834" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Dec</text>
   <line x1="473" y1="386" x2="855" y2="386" stroke="#21262D" stroke-width="1"/>
@@ -184,7 +184,7 @@
   <circle cx="604" cy="404" r="3" fill="#34D399"/>
   <text x="618" y="407.5" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">T</text>
   <rect x="639" y="395" width="36" height="18" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
-  <circle cx="648" cy="404" r="3" fill="#34D399"/>
+  <circle cx="648" cy="404" r="3" fill="#38BDF8"/>
   <text x="662" y="407.5" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">W</text>
   <rect x="683" y="395" width="36" height="18" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
   <circle cx="692" cy="404" r="3" fill="#334155"/>
@@ -196,7 +196,7 @@
   <circle cx="780" cy="404" r="3" fill="#38BDF8"/>
   <text x="794" y="407.5" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">S</text>
   <rect x="815" y="395" width="36" height="18" rx="5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
-  <circle cx="824" cy="404" r="3" fill="#34D399"/>
+  <circle cx="824" cy="404" r="3" fill="#38BDF8"/>
   <text x="838" y="407.5" text-anchor="middle" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9">S</text>
   <rect x="27" y="456" width="846" height="3" rx="1.5" fill="url(#topAccent)" opacity="0.65"/>
 </svg>
