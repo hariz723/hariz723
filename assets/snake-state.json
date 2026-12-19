@@ -3,6 +3,10 @@
   "cols": 12,
   "snake": [
     [
+      7,
+      9
+    ],
+    [
       6,
       9
     ],
@@ -13,10 +17,6 @@
     [
       4,
       9
-    ],
-    [
-      4,
-      8
     ]
   ],
   "direction": "down",
@@ -26,7 +26,7 @@
   ],
   "score": 10,
   "best": 10,
-  "moves": 7,
+  "moves": 8,
   "status": "playing",
-  "last_player": "@praveenkumar-selvakumar-agilysys moved down"
+  "last_player": "@hariz723 moved down"
 }
