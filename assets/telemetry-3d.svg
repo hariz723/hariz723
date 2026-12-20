@@ -29,7 +29,7 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
   <text x="42" y="34" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.1">hariz723 // 3D GITHUB TELEMETRY</text>
-  <text x="874" y="34" text-anchor="end" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SYNCED 2026-12-19 UTC</text>
+  <text x="874" y="34" text-anchor="end" fill="#7D8590" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">SYNCED 2026-12-20 UTC</text>
   <line x1="24" y1="50" x2="876" y2="50" stroke="#21262D" stroke-width="1"/>
 
   <rect x="32" y="72" width="198" height="78" rx="12" fill="#070A0F" stroke="#1E293B" stroke-width="1"/>
@@ -42,14 +42,14 @@
   <rect x="243" y="66" width="198" height="78" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
   <rect x="244" y="67" width="196" height="3" rx="1.5" fill="#34D399" opacity="0.85"/>
   <text x="259" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">ACTIVE DAYS</text>
-  <text x="259" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">34</text>
+  <text x="259" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">35</text>
   <text x="427" y="117" text-anchor="end" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Last 366 Days</text>
   <rect x="464" y="72" width="198" height="78" rx="12" fill="#070A0F" stroke="#1E293B" stroke-width="1"/>
   <rect x="459" y="66" width="198" height="78" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
   <rect x="460" y="67" width="196" height="3" rx="1.5" fill="#818CF8" opacity="0.85"/>
   <text x="475" y="90" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="0.8">BEST STREAK</text>
   <text x="475" y="119" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">3d</text>
-  <text x="643" y="117" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Current: 2d</text>
+  <text x="643" y="117" text-anchor="end" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">Current: 3d</text>
   <rect x="680" y="72" width="198" height="78" rx="12" fill="#070A0F" stroke="#1E293B" stroke-width="1"/>
   <rect x="675" y="66" width="198" height="78" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
   <rect x="676" y="67" width="196" height="3" rx="1.5" fill="#F472B6" opacity="0.85"/>
@@ -170,9 +170,9 @@
   </g>
   <text x="803" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Nov</text>
   <g>
-    <polygon points="824,251.3 834,255.8 834,358.5 824,354" fill="#10B981"/>
-    <polygon points="834,255.8 844,251.3 844,354 834,358.5" fill="#047857"/>
-    <polygon points="834,246.8 844,251.3 834,255.8 824,251.3" fill="#34D399"><animate attributeName="opacity" values="1;0.65;1" dur="3.2s" begin="2.42s" repeatCount="indefinite"/></polygon>
+    <polygon points="824,242.0 834,246.5 834,358.5 824,354" fill="#10B981"/>
+    <polygon points="834,246.5 844,242.0 844,354 834,358.5" fill="#047857"/>
+    <polygon points="834,237.5 844,242.0 834,246.5 824,242.0" fill="#34D399"><animate attributeName="opacity" values="1;0.65;1" dur="3.2s" begin="2.42s" repeatCount="indefinite"/></polygon>
   </g>
   <text x="834" y="374" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.8">Dec</text>
   <line x1="473" y1="386" x2="855" y2="386" stroke="#21262D" stroke-width="1"/>
